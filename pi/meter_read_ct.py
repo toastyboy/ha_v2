@@ -48,7 +48,7 @@ while True:
         nw = datetime.now()
         hrs = nw.hour;mins = nw.minute;
         if hrs == 0 and mins <= 1:
-          day_meter_round = 0
+          day_meter = 0
 
         myobj = {'varname': 'elec_5sec' ,
                  'value': kwatts,
